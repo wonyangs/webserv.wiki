@@ -11,6 +11,7 @@
 ## NGINX
 - [Directives](NGINX-Directives)
 - [NGINX가 요청을 처리하는 법](NGINX가-요청을-처리하는-법)
+- [Inside NGINX: How We Designed for Performance & Scale](Inside-NGINX:-How-We-Designed-for-Performance-&-Scale)
 
 # 🗂️ 기록
 
