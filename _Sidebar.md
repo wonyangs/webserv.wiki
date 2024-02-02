@@ -26,9 +26,16 @@
 
 # 🗂️ 기록
 
-## 💻 개발 일지
-- [허용 함수 정리]()
+## 💻 학습 및 개발 일지
+- [허용 함수 정리](허용-함수-정리)
+- [소켓 프로그래밍](소켓-프로그래밍)
+- [CGI](CGI)
+- [가상 호스트](가상-호스트)
+- [NGINX autoindex 동작 정리](NGINX-autoindex-동작-정리)
 - [HTTP Request 파싱](HTTP-Request-Parsing)
+- [HTTP Request 값 유효성 검사](HTTP-Request-값-유효성-검사)
+- [Config 파일 Parsing](Config-파일-Parsing)
+
 
 ## 📅 데일리 스크럼
 - [템플릿](데일리-스크럼-템플릿)
